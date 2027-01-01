@@ -1,0 +1,20 @@
+{
+  "designation": "Post-hoc / Sensitivity Analysis",
+  "scope": "Exact gap test conditional on the stored logits. Shifting exponentials rerun in the local numerical environment. No assertion of original source-code execution or refit.",
+  "counts": {
+    "files": 101,
+    "rows": 87551,
+    "positions": 2742716,
+    "rejected_rows": 900,
+    "rejected_positions": 32121,
+    "zero_prob": 3022,
+    "zero_exp": 3022,
+    "gap_checks": 3022,
+    "newly_zero": 0,
+    "changed_floats": 0
+  },
+  "upper_bound_1075_log_2": "26804719546819046657890815463281001808764668442737071/35973056709409582523288457853167768006174354650988",
+  "series_terms": 30,
+  "minimum_excess_above_bound": "125158341067851977843610127119443067746145997466072791006533179/5062757649746084901897407196483745663806143833699088927570264064",
+  "numpy": "2.3.5"
+}

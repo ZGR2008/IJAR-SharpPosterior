@@ -1,0 +1,236 @@
+{
+  "label": "Post-hoc / Sensitivity Analysis",
+  "scope": "Exact ordering of saved optima and comparison of saved hexadecimal floats. No new optimization or retraining. Screen counts are read from archived indicators.",
+  "fig2_epsilons": 482,
+  "fig2_intervals": 883,
+  "screen_counts": {
+    "lda": {
+      "M": 1664260,
+      "strict_screen": 1664260,
+      "hit": 125352,
+      "max_m": 10
+    },
+    "lr": {
+      "M": 1664260,
+      "strict_screen": 1664260,
+      "hit": 123466,
+      "max_m": 15
+    },
+    "knn": {
+      "M": 1569776,
+      "strict_screen": 1569776,
+      "hit": 201031,
+      "max_m": 16
+    },
+    "rf": {
+      "M": 1569776,
+      "strict_screen": 1569776,
+      "hit": 307419,
+      "max_m": 14
+    }
+  },
+  "older": {
+    "both_primary": {
+      "B": 0,
+      "Multiple": 90
+    },
+    "both_scaled": {
+      "B": 2,
+      "Multiple": 14
+    }
+  },
+  "coverage": {
+    "original_states": 71513,
+    "original_fields": 858156,
+    "original_positions": 83434,
+    "selected_rows": 49735,
+    "selected_fields": 596820
+  },
+  "original": {
+    "P": {
+      "positions": 63811,
+      "H": 7538,
+      "J": 6989,
+      "truth": 48,
+      "pet_H": 7522,
+      "no_image_no_text_H": 16
+    },
+    "R": {
+      "positions": 19623,
+      "H": 3232,
+      "J": 3203,
+      "truth": 20,
+      "pet_H": 3124,
+      "no_image_no_text_H": 13
+    }
+  },
+  "matched_original": {
+    "common": 14677,
+    "H": 341,
+    "J": 312,
+    "H_Pet": 341,
+    "same_menu": 688,
+    "H_same_menu": 9,
+    "nonvisual": 24,
+    "H_nonvisual": 0
+  },
+  "selected": {
+    "primary": {
+      "R_chosen": 793,
+      "R_H": 8,
+      "R_J": 6,
+      "R_true_H": 0,
+      "P_chosen": 1261,
+      "P_H": 7,
+      "P_J": 5,
+      "P_true_H": 0,
+      "common_row": 317,
+      "row_H": 0,
+      "same_candidate": 29,
+      "same_candidate_H": 0
+    },
+    "scaled": {
+      "R_chosen": 956,
+      "R_H": 5,
+      "R_J": 4,
+      "R_true_H": 0,
+      "P_chosen": 282,
+      "P_H": 0,
+      "P_J": 0,
+      "P_true_H": 0,
+      "common_row": 54,
+      "row_H": 0,
+      "same_candidate": 6,
+      "same_candidate_H": 0
+    },
+    "class": {
+      "R_chosen": 9731,
+      "R_H": 372,
+      "R_J": 312,
+      "R_true_H": 2,
+      "P_chosen": 10098,
+      "P_H": 110,
+      "P_J": 103,
+      "P_true_H": 2,
+      "common_row": 7961,
+      "row_H": 3,
+      "same_candidate": 2173,
+      "same_candidate_H": 0
+    },
+    "double": {
+      "R_chosen": 4946,
+      "R_H": 215,
+      "R_J": 205,
+      "R_true_H": 1,
+      "P_chosen": 21668,
+      "P_H": 1374,
+      "P_J": 1302,
+      "P_true_H": 0,
+      "common_row": 3983,
+      "row_H": 5,
+      "same_candidate": 1425,
+      "same_candidate_H": 0
+    }
+  },
+  "solver": {
+    "dual": {
+      "states": 220,
+      "exact_H": 11,
+      "exact_J": 6,
+      "finite_fields": 2613,
+      "nonfinite_fields": 27,
+      "invalid_states": 9,
+      "large_errors": 190,
+      "J_false_positive": 1,
+      "H_false_positive": 1
+    },
+    "primal": {
+      "states": 220,
+      "exact_H": 11,
+      "exact_J": 6,
+      "finite_fields": 2613,
+      "nonfinite_fields": 27,
+      "invalid_states": 9,
+      "large_errors": 176,
+      "H_false_positive": 1
+    }
+  },
+  "flagged_prior": 35,
+  "strict_event_differences": [
+    {
+      "index": 51,
+      "task": 402,
+      "pair": "P",
+      "formulation": "primal",
+      "metric": "H",
+      "fields_exceeding_abs_1e_minus_7": 9,
+      "exact_H": false,
+      "exact_J": false,
+      "naive_H": true,
+      "naive_J": false,
+      "exact_tied_fields": [
+        "r2",
+        "r3"
+      ],
+      "exact_value": "0",
+      "stored_hex": {
+        "r2": "0x1.27331aa3ac3e6p-1",
+        "r3": "0x1.27331aa3ac3e5p-1",
+        "r4": "0x1.27331aa3ac3edp-1",
+        "a2": "0x1.61c33e0e6e5b2p-2",
+        "a3": "0x1.61c33e0e6e5b4p-2",
+        "a4": "0x1.61c33e0e6e5b4p-2"
+      }
+    },
+    {
+      "index": 89,
+      "task": 8037,
+      "pair": "P",
+      "formulation": "dual",
+      "metric": "J",
+      "fields_exceeding_abs_1e_minus_7": 0,
+      "exact_H": true,
+      "exact_J": false,
+      "naive_H": true,
+      "naive_J": true,
+      "exact_tied_fields": [
+        "a3",
+        "a4"
+      ],
+      "exact_value": "47119652200425356535585849360952459625331043882838784/927578848595557957290295484792547325554601370919247691",
+      "stored_hex": {
+        "r2": "0x1.867c07a9f36f3p-1",
+        "r3": "0x1.7796c1f4be2a3p-1",
+        "r4": "0x1.bb0232d88a348p-1",
+        "a2": "0x1.ca67dd51ddc7ap-6",
+        "a3": "0x1.a024430d49996p-5",
+        "a4": "0x1.a024430d499a2p-5"
+      }
+    },
+    {
+      "index": 181,
+      "task": 8020,
+      "pair": "R",
+      "formulation": "dual",
+      "metric": "H",
+      "fields_exceeding_abs_1e_minus_7": 0,
+      "exact_H": false,
+      "exact_J": false,
+      "naive_H": true,
+      "naive_J": false,
+      "exact_tied_fields": [
+        "r2",
+        "r3"
+      ],
+      "exact_value": "2253681054794/2753929357789",
+      "stored_hex": {
+        "r2": "0x1.a2fee98d2f160p-1",
+        "r3": "0x1.a2fee98d2f15dp-1",
+        "r4": "0x1.a5ec69ea0f68ap-1",
+        "a2": "0x1.2ba38c60209a1p-3",
+        "a3": "0x1.2ba38c60209a1p-3",
+        "a4": "0x1.381aa3088f2b8p-3"
+      }
+    }
+  ]
+}

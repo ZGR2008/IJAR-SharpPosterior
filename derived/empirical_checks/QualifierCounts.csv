@@ -1,0 +1,30 @@
+﻿pattern,main_v7,main_v8,supp_v7,supp_v8,extended_notes
+Post-hoc / Sensitivity Analysis,7,6,112,18,3
+post hoc,1,0,0,0,0
+negative,1,1,87,31,2
+not significant,0,0,0,0,0
+exploratory,3,3,9,4,0
+observational,0,0,0,0,0
+pooled,4,5,23,11,0
+macro,2,2,7,7,1
+confidence interval,0,0,1,1,0
+zero,31,36,282,107,18
+nonfinite,1,1,4,2,0
+abstention,4,2,7,3,4
+does not,5,5,50,11,1
+only,18,18,224,84,5
+Human scientific review,2,2,3,0,0
+FILL_DATA,8,8,0,0,0
+conditional,8,7,31,15,1
+prespecified,3,3,5,2,0
+smoothing,7,9,14,7,0
+true label,11,11,65,14,0
+zero votes,2,3,7,5,0
+unattainable,2,2,2,2,0
+identities,3,4,9,4,6
+independent,4,5,51,11,2
+OpenAI Codex,2,5,3,2,1
+nonpositive,2,2,13,4,0
+undefined,4,4,7,4,0
+strict,45,43,525,188,20
+outcome-selected,1,1,0,1,0

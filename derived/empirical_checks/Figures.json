@@ -1,0 +1,70 @@
+[
+ {
+  "file": "Figure_1.pdf",
+  "sha256": "93f835a3b9f246368a98173bbc7569ee15f023516e6658bb20665b9aaf480492",
+  "unchanged_v7": true
+ },
+ {
+  "file": "Figure_1.png",
+  "sha256": "159742b01a6756918218477ea9be9e8fae398a7928d6b4b7c053bc566245cb59",
+  "unchanged_v7": true,
+  "px": [
+   8191,
+   2997
+  ],
+  "dpi": [
+   1270.0,
+   1270.0
+  ],
+  "metadata_keys": [
+   "dpi"
+  ]
+ },
+ {
+  "file": "Figure_2.pdf",
+  "sha256": "7f28e8fe1e87b31fdf7258d1226b23560778544f2763a6ce84e8ec518a76aa05",
+  "unchanged_v7": true
+ },
+ {
+  "file": "Figure_2.png",
+  "sha256": "70b11f81eb539cbfe040cbbfa34b059dae6b392f6b7d2e467f88eaab78d47cb7",
+  "unchanged_v7": true,
+  "px": [
+   3870,
+   2220
+  ],
+  "dpi": [
+   599.9988,
+   599.9988
+  ],
+  "metadata_keys": [
+   "dpi"
+  ]
+ },
+ {
+  "file": "Figure_3.pdf",
+  "sha256": "747893698187c368ed5f8e79c104cfa3cfa392f83024415de8502d0f7d57809f",
+  "unchanged_v7": true
+ },
+ {
+  "file": "Figure_3.png",
+  "sha256": "e4baeee296ed833c72a57aa879dbab276fa2ebe5f6a559441ad34d8a907d6f1d",
+  "unchanged_v7": true,
+  "px": [
+   8191,
+   6235
+  ],
+  "dpi": [
+   1270.0,
+   1270.0
+  ],
+  "metadata_keys": [
+   "dpi"
+  ]
+ },
+ {
+  "file": "FigureAltText.txt",
+  "sha256": "fdc2e687690ca0c4de39f548e88ef3fbb551ed926cbdea2bc684e31fd3231723",
+  "unchanged_v7": true
+ }
+]

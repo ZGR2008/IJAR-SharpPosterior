@@ -1,0 +1,11 @@
+﻿v7line,learner,measure,archived variance,exact decimal (TeX),SI_exact_line,v8_line,comparison
+625,RF,Changed sets,114623/300,$382.07\overline{6}$,2170,609,equal by integer arithmetic
+626,RF,Entries removed,4042746/25,"161,709.84",2171,610,equal by integer arithmetic
+627,RF,Residual after two rivals,2877,"2,877",2172,611,equal by integer arithmetic
+628,RF,True hits lost,2977/300,$9.92\overline{3}$,2173,612,equal by integer arithmetic
+629,RF,True hits lost by two rivals,41/4,10.25,2174,613,equal by integer arithmetic
+631,NN,Changed sets,11351/100,113.51,2176,615,equal by integer arithmetic
+632,NN,Entries removed,4201082/75,"$56{,}014.42\overline{6}$",2177,616,equal by integer arithmetic
+633,NN,Residual after two rivals,121057/75,"$1{,}614.09\overline{3}$",2178,617,equal by integer arithmetic
+634,NN,True hits lost,3923/300,$13.07\overline{6}$,2179,618,equal by integer arithmetic
+635,NN,True hits lost by two rivals,639/100,6.39,2180,619,equal by integer arithmetic

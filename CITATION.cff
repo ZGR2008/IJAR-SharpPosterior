@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and this replication package."
+title: "IJAR-SharpPosterior: replication package for Sharp posterior guarantees for sparse randomized decisions under uncertain class priors"
+version: 1.0.0
+date-released: 2027-01-01
+license: MIT
+authors:
+  - family-names: Zeng
+    given-names: Guorui
+    affiliation: "Jiujiang Polytechnic University of Science and Technology"
+  - family-names: Li
+    given-names: Zhengju
+    affiliation: "Jiujiang Polytechnic University of Science and Technology"
+  - family-names: Luo
+    given-names: Jing
+    affiliation: "Jiujiang Polytechnic University of Science and Technology"
+  - family-names: Luo
+    given-names: Fuxia
+    affiliation: "Jiujiang Polytechnic University of Science and Technology"
+repository-code: "https://github.com/GuoruiZeng/IJAR-SharpPosterior"
+keywords:
+  - imprecise probability
+  - E-admissibility
+  - maximality
+  - total variation
+  - robust classification

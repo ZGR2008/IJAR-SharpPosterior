@@ -1,0 +1,15 @@
+{
+  "purpose": "Post-hoc / Sensitivity Analysis",
+  "binary_fixture_scenarios": 14,
+  "prior_failure": "At K=2, rank>2 rejects code zero. The old nesting assertion then fails.",
+  "corrected": "s=(code==0)|(code>2) defines a cap of at most two, truncated at K-1.",
+  "unchanged_table_rows": {
+    "by_task.csv": 4200,
+    "by_class.csv": 30450,
+    "supports.csv": 30450,
+    "mixtures.csv": 600
+  },
+  "unchanged_failure_examples": 2,
+  "original_sha256": "3fe3a25901022d52d69df0a3f5635efa7a061b97a7af42c14fe43f5cdb66057c",
+  "safe_evaluator_sha256": "c874f671ef8afabcdbf08036827b94dc5052c83c8d0e62426fdb0b12b80ce2a8"
+}
