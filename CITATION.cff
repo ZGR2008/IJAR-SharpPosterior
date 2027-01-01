@@ -17,7 +17,7 @@ authors:
   - family-names: Luo
     given-names: Fuxia
     affiliation: "Jiujiang Polytechnic University of Science and Technology"
-repository-code: "https://github.com/GuoruiZeng/IJAR-SharpPosterior"
+repository-code: "https://github.com/ZGR2008/IJAR-SharpPosterior"
 keywords:
   - imprecise probability
   - E-admissibility

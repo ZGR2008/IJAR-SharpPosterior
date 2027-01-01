@@ -65,4 +65,4 @@ If you use these materials, please cite the manuscript and this repository.
 ## Archive record
 
 Release: v1.0.0 (2027-01-01). Public repository identifier:
-<https://github.com/GuoruiZeng/IJAR-SharpPosterior>.
+<https://github.com/ZGR2008/IJAR-SharpPosterior>.
